@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101c1b">
-<title>Loto Facile — Tableau</title>
+<title>Loto — Tableau</title>
 <style>
 :root{color-scheme:dark;--bg:#101c1b;--panel:#172725;--line:#304541;--text:#f4f4e9;--muted:#a6b8ad;--gold:#e6bc62}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#28433c 0,transparent 58%),var(--bg);color:var(--text);font-family:Segoe UI,Arial,sans-serif;min-height:100vh}
@@ -17,7 +17,7 @@
 </head>
 <body>
 <div class="wrap">
-  <header class="top"><div class="brand"><div class="mark">L</div><div><h1>LOTO FACILE</h1><p>Le tableau du loto, visible par tout le monde</p></div></div><div class="topright"><div class="pill">Numéros choisis <b id="countTop">0</b> / 99</div><button class="btn subtle" id="fullBtn" title="Plein écran">⛶ Plein écran</button></div></header>
+  <header class="top"><div class="brand"><div class="mark">L</div><div><h1>LOTO</h1><p>Le tableau du loto, visible par tout le monde</p></div></div><div class="topright"><div class="pill">Numéros choisis <b id="countTop">0</b> / 99</div><button class="btn subtle" id="fullBtn" title="Plein écran">⛶ Plein écran</button></div></header>
   <main class="main">
     <section class="panel stage" aria-live="polite"><div class="label" id="stageLabel">Cliquez sur un numéro dans la grille</div><div class="ball empty" id="ball">—</div><div class="status-badge" id="statusBadge"></div><div class="drawn-count">Numéros sélectionnés : <b id="count">0</b> sur 99</div><div class="buttons"><button class="btn" id="undoBtn" disabled>↶ &nbsp; Annuler le dernier</button><button class="btn subtle" id="resetBtn">Nouvelle partie</button></div><div class="announce"><div class="announce-title">Mode de jeu</div><select class="mode-select" id="modeSelect" aria-label="Choisir le mode de jeu"><option value="">Sélectionner un mode de jeu…</option><option value="Quine">Quine</option><option value="Carton plein">Carton plein</option><option value="Carton vide">Carton vide</option></select></div></section>
     <section class="panel board"><div class="boardhead"><h2>Numéros de 1 à 99</h2><span id="boardHint">Cliquez sur un numéro pour l’afficher</span></div><div class="grid" id="grid" aria-label="Grille interactive des numéros de 1 à 99"></div></section>
